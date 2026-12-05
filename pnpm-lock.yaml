@@ -3895,8 +3895,13 @@ packages:
     resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
+<<<<<<< HEAD
   undici@7.30.5:
     resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
+=======
+  undici@7.30.4:
+    resolution: {integrity: sha512-6Rm9gfqCSduFg96dw2p7LwBtT67I8b+5/qYOY9o9+CPdbfs8sEiNvXs7FTn8d7TW5ykMsk+aWE/jIYhDnmNOWg==}
+>>>>>>> 1b7b314c0c8f51c5bc72d52b2e50e584f5af1588
     engines: {node: '>=20.18.1'}
 
   unified@11.0.5:
@@ -5465,7 +5470,11 @@ snapshots:
       parse5: 7.3.0
       parse5-htmlparser2-tree-adapter: 7.1.0
       parse5-parser-stream: 7.1.2
+<<<<<<< HEAD
       undici: 7.30.5
+=======
+      undici: 7.30.4
+>>>>>>> 1b7b314c0c8f51c5bc72d52b2e50e584f5af1588
       whatwg-mimetype: 4.0.0
 
   chokidar@3.6.0:
@@ -8125,7 +8134,11 @@ snapshots:
 
   undici@6.29.2: {}
 
+<<<<<<< HEAD
   undici@7.30.5: {}
+=======
+  undici@7.30.4: {}
+>>>>>>> 1b7b314c0c8f51c5bc72d52b2e50e584f5af1588
 
   unified@11.0.5:
     dependencies:
